@@ -1,0 +1,3 @@
+Functional programming is the art of writing easily readable code that is also efficient - in other words writing eloquent code. By taking advantage of various built in methods / functions such as those on objects and arrays, we can avoid writing blocky chunks of code while still maintaining readability and efficiency.
+
+Some examples of Array methods available are forEach, map, filter, and reduce. Each has a purpose that can save a lot of time and effort. 
