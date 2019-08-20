@@ -1,0 +1,5 @@
+HTTP is a protocol for communications between hosts and clients on a network. To facilitate communications across different devices, a server only communicates with its clients on a request basis and 'forgets' the client as soon as communications are over. This makes HTTP a 'stateless' protocol.
+
+Communications are held through a request / response cycle. Clients make a request to the host by URL and receives a response in return. The most popular HTTP requests (verbs) are GET, POST, PUT, and DELETE. Servers are not always able to accommodate client requests and there are numerous status codes to provide feedback when something goes wrong (or right). To elaborate on the request/response cycle mentioned earlier - the request is comprised of a url and a verb and the response is a message body and status code.
+
+Some tools that use Javascript to handle these communications are ExpressJS and JQuery/Ajax.
