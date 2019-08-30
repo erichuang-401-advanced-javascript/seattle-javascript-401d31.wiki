@@ -1,0 +1,3 @@
+Role based account control is a method of organizing and dividing control and access. For example, in a company the level of access granted to an employee can define their responsibilities and limits the amount of damage to the company if their access was misused. In this way, the company is both increasing their organizational structure and decreasing their exposure to risk.
+
+In terms of designing access controls for our API exercise, we can define the amount of capabilities any user has by adding it to the access token they use to access the website. For example, read access might be granted to anyone who is a verified user, but deleting something from the database should only be a capability available to an administrator.
