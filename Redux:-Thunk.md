@@ -11,7 +11,6 @@ function num1(a) {
 let shouldBeThree = num1(1)(2); // 3
 ```
 Because the call stack is LIFO, functions will resolve the innermost calculations/functions first before it will moving "outwards". In this case sum() will not resolve until its function calling _b_ is resolved, which will only resolve when a + b is finished. Once a + b is done, _b_ resolves, then _a_. This segmentation can be used to control when a desired result will happen.
-```
 
 To put this in context with redux dispatches and async calls to the database, we first change our mapPropsToDispatch function to return functions, not direct dispatches:
 
@@ -33,7 +32,6 @@ By wrapping the dispatch in a function we are delaying the dispatch so that it d
 ----------------------------------------------------------------------------
  user-actions.js
 ----------------------------------------------------------------------------
-
 ```
 createUser = (data) => {
   return (dispatch) => {
