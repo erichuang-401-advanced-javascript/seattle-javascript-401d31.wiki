@@ -14,9 +14,9 @@ Because the call stack is LIFO, functions will resolve the innermost calculation
 
 To put this in context with redux dispatches and async calls to the database, we first change our mapPropsToDispatch function to return functions, not direct dispatches:
 
-----------------------------------------------------------------------------
+============================================================================
  component.js
-----------------------------------------------------------------------------
+============================================================================
 ```
 import createUser from '../actions/user-actions';
 
@@ -29,9 +29,9 @@ const mapPropsToDispatch = dispatch => {
 }
 ```
 By wrapping the dispatch in a function we are delaying the dispatch so that it doesn't go directly to the reducer before thunk intercepts it.
-----------------------------------------------------------------------------
+============================================================================
  user-actions.js
-----------------------------------------------------------------------------
+============================================================================
 ```
 createUser = (data) => {
   return (dispatch) => {
